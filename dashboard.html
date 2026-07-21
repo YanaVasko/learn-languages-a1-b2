@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>French A1/A2 – Learn French</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="topbar">
+  <button id="back-btn" onclick="goBack()">← Back</button>
+  <h1 id="topbar-title">🇫🇷 Learn French</h1>
+  <button id="level-badge" onclick="goLevel()">A1</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="screen-dash" class="screen active">
+  <div class="dash-header" id="dash-header">
+    <h2 id="dash-title">A1 – Beginner</h2>
+    <p id="dash-sub">Follow the 8-week plan. Complete each week in order.</p>
+    <div class="progress-ring">
+      <div class="ring-stat"><div class="val" id="stat-done">0</div><div class="lbl">Weeks done</div></div>
+      <div class="ring-stat"><div class="val" id="stat-total">8</div><div class="lbl">Total weeks</div></div>
+      <div class="ring-stat"><div class="val" id="stat-pct">0%</div><div class="lbl">Complete</div></div>
+    </div>
+  </div>
+
+  <div id="dash-content"></div>
+
+  <div class="bottom-nav">
+    <button class="bn-item active" onclick="dashTab('plan',this)"><span class="bn-icon">📅</span><span>Plan</span></button>
+    <button class="bn-item" onclick="dashTab('topics',this)"><span class="bn-icon">📚</span><span>Topics</span></button>
+    <button class="bn-item" onclick="dashTab('grammar',this)"><span class="bn-icon">📐</span><span>Grammar</span></button>
+    <button class="bn-item" onclick="dashTab('tables',this)"><span class="bn-icon">📊</span><span>Reference</span></button>
+    <button class="bn-item" onclick="dashTab('exam',this)"><span class="bn-icon">🎓</span><span>Exam</span></button>
+  </div>
+</div>
+
+<!-- TOPIC / EXERCISE VIEW -->
+<div id="screen-topic" class="screen">
+  <div class="ex-tabs" id="ex-tabs"></div>
+  <div class="pb-wrap"><div class="pb" id="prog-bar" style="width:0%"></div></div>
+  <div id="exercise-area"></div>
+</div>
+
+<!-- GRAMMAR DETAIL -->
+<div id="screen-grammar" class="screen">
+  <div id="grammar-content"></div>
+</div>
+
+<!-- EXAM -->
+<div id="screen-exam" class="screen">
+  <div id="exam-content"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

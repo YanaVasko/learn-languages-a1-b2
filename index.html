@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>French A1/A2 – Learn French</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="topbar">
+  <h1>🇫🇷 Learn French</h1>
+</div>
+
+<div id="screen-level" class="screen active">
+  <div style="text-align:center;margin-bottom:24px">
+    <div style="font-size:48px;margin-bottom:10px">🇫🇷</div>
+    <h2 style="font-size:24px;font-weight:800">Learn French</h2>
+    <p style="font-size:14px;color:var(--gray);margin-top:6px">Choose your level to begin</p>
+  </div>
+  <div class="level-card a1" onclick="chooseLevel('A1')">
+    <div class="lc-icon">🌱</div>
+    <h2>A1 – Beginner</h2>
+    <p>Start from zero. Learn greetings, numbers, food, travel and everyday phrases. Perfect if you've never studied French before.</p>
+    <span class="lc-tag">8 weeks · 8 topics · Grammar basics</span>
+  </div>
+  <div class="level-card a2" onclick="chooseLevel('A2')">
+    <div class="lc-icon">🌿</div>
+    <h2 style="color:var(--plum)">A2 – Elementary</h2>
+    <p>You know the basics. Expand to daily routines, work, health, hobbies and more complex sentences.</p>
+    <span class="lc-tag" style="background:var(--plum-l);color:var(--plum)">8 weeks · 8 topics · Grammar intermediate</span>
+  </div>
+</div>
+
+<script>
+function chooseLevel(level){
+  localStorage.setItem('fr_level',level);
+  location.href='dashboard.html?level='+level;
+}
+</script>
+</body>
+</html>

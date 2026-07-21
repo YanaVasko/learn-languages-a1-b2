@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "name": "learn-french-a1-a2-yv",
+  "builds": [
+    { "src": "*.html", "use": "@vercel/static" },
+    { "src": "*.css", "use": "@vercel/static" },
+    { "src": "*.js", "use": "@vercel/static" }
+  ]
+}
