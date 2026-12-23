@@ -1,4 +1,4 @@
-# Learn French — A1/A2/B1/B2
+# Learn languages — A1/A2/B1/B2
 
 A static, no-build web app for learning French across all four CEFR levels: A1 (Beginner), A2 (Elementary), B1 (Intermediate), and B2 (Upper-Intermediate).
 
