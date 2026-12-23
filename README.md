@@ -2,7 +2,7 @@
 
 A static, no-build web app for learning French across all four CEFR levels: A1 (Beginner), A2 (Elementary), B1 (Intermediate), and B2 (Upper-Intermediate).
 
-**Live:** https://learn-french-a1-a2-yv.vercel.app
+**Live:** https://learn-languages-a1-b2.vercel.app
 
 ## Features
 
